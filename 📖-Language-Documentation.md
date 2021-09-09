@@ -20,7 +20,8 @@ Both single-line and multi-line comments are supported.
 // Single-line comment
 
 /* 
-   Multi-line comments
+   Multi-line
+   comment
 */
 ```
 
