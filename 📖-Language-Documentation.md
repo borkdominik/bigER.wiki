@@ -1,19 +1,18 @@
-This page contains the documentation for the language.  
+> ### ⚠️ This page is still work in progress
 
-
-**_----- Work in progress -----_**
+<br>
 
 ## General
-
-### Header
+ 
 The header has to include the `erdiagram` keyword followed by a name for the model. To enable SQL code generation use the `generateSql` flag next.
 
 ```
 erdiagram University
 generateSql
 ```
+<br>
 
-### Comments
+**Comments**  
 Both single-line and multi-line comments are supported.
 
 ```
@@ -24,10 +23,10 @@ Both single-line and multi-line comments are supported.
    comment
 */
 ```
-
+<br>
 
 ## Entity
-
+ 
 Entities are created with the `entity` keyword followed by a unique name and can contain [Attributes](##Attributes) within curly braces.
  
 ```
@@ -35,16 +34,17 @@ entity Student {
    student_id: int key
 }
 ```
+<br>
 
-### Weak entities
+**Weak entities**
 
-### Inheritance
+**Inheritance**
 
+<br>
 
 ## Relationship
 
 Relationships are created with the `relationship` keyword followed by a unique name and contain the participating entities within curly braces. Cardinality is stated within square brackets.
-
 
 ```
 relationship publishes {
@@ -54,29 +54,33 @@ relationship publishes {
 
 Relationships can also include [Attributes](##Attributes).
 
-
 ```
 relationship take_exam {
    Student[N] -> Exam[N]
    points: double
 }
 ```
+<br>
 
-### Ternary Relationship
-
+**Ternary Relationship**  
 ```
 relationship takes_exam {
     Course[N] -> Professor[1] -> Student[N]
 }
 ```
+<br>
 
 ### Recursive Relationship
+
+<br>
 
 ## Attributes
 
 Attributes follow the form `name: datatype classification`.
 
-### Datatypes
+<br>
+
+**Datatypes**
 
 The following datatypes can be used:
 
@@ -86,7 +90,9 @@ The following datatypes can be used:
 * `boolean`
 * `datetime`
 
-### Classification
+<br>
+
+**Classification**
 
 * `key`
 * `partial-key` (only for weak entities)
