@@ -10,7 +10,7 @@ Features of the bigER Modeling Tool are summarized in four different sections:
 
 <br>
 
-### ER Concepts
+## ER Concepts
 
 | Concept | Text | Diagram | Generator | Additional Info | 
 | ------- | :--: | :-----: | :-------: | --------------- |
@@ -34,11 +34,11 @@ Features of the bigER Modeling Tool are summarized in four different sections:
 
 <br>
 
-### Textual Editor
+## Textual Editor
 
 The textual editor contains various language features to assist in creating correct ER models and are categorized as either *declarative* or *programmatic*. Declarative language features are realized through configuration files, while the programmatic language features are offered by a language server communicating through the [Language Server Protocol (LSP)](https://microsoft.github.io/language-server-protocol/).
 
-#### Declarative language features 
+### Declarative language features 
 
 | Feature  | Supported | Additional info  |
 | ------------- | :------:| ------------- | 
@@ -52,7 +52,7 @@ The textual editor contains various language features to assist in creating corr
 | Folding | |  |
 
 
-#### Programmatic language features 
+### Programmatic language features 
 
 | LSP method  | Supported | Additional info  |
 | ------------- | :------:| ------------- | 
@@ -78,12 +78,12 @@ The textual editor contains various language features to assist in creating corr
 
 <br>
 
-### Diagram
+## Diagram
 
 
 
 <br>
 
-### Generator
+## Generator
 
 
