@@ -2,14 +2,11 @@
 
 <br>
 
-The bigER modeling tool offers *Hybrid Modeling* of Entity Relationship models, allowing to create ER Diagrams either with a textual editor or by interacting with the corresponding graphical view. Both components are synchronized, however, the textual model acts the leading model, meaning the diagram is generated out of the textually specified model elements. 
-
-
-Features of the bigER Modeling Tool can be put into four different categories:
-- **ER Concepts** - ER model concepts supported by the language
-- **Textual Editor** - Smart editing features for the textual code editor (including supported LSP methods)
-- **Diagram**
-- **Generator**
+Features of the bigER Modeling Tool are summarized in four different sections:
+- [**ER Concepts**](er-concepts), displaying support for concepts of the ER model within the different components 
+- **Textual Editor**, containing smart editing features for the textual code editor (including supported LSP methods)
+- **Diagram**, showing how the model elements are rendered graphically and possible interactions
+- **Generator** 
 
 <br>
 
@@ -26,7 +23,7 @@ Features of the bigER Modeling Tool can be put into four different categories:
 | Min-Max |  | | | Alternative notation for cardinality |
 | Partial/Full Participation | | | | |
 | **Attributes** | ✔️ | ✔️ | ✔️  | Can be declared for entities or relationships <br> (Relationship attributes are only visible in the diagram on hover)  |
-| Keys | ✔️ | ✔️ | ✔️ | `key` (primary key) and `partial-key` (for weak entities) |
+| **Keys** | ✔️ | ✔️ | ✔️ | `key` (primary key) and `partial-key` (for weak entities) |
 | Datatypes | ✔️ | ✔️ | ✔️ | `string`, `int`, `double`, `boolean`, `datetime` |
 | Attribute Classifications | ✔️ | ✔️ | 〰️ | `key`, `optional`, `derived`, `multi-valued` <br> (only partially supported with SQL generation) |
 | Generalization (EER) | ✔️ | ✔️ | ✔️ | Allows entities to inherit attributes from another entity |
