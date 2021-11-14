@@ -26,7 +26,7 @@ Features of the bigER Modeling Tool are summarized in four different sections:
 | **Keys** | ✔️ | ✔️ | ✔️ | `key` (primary key) and `partial-key` (for weak entities) |
 | Datatypes | ✔️ | ✔️ | ✔️ | `string`, `int`, `double`, `boolean`, `datetime` |
 | Attribute Classifications | ✔️ | ✔️ | 〰️ | `key`, `optional`, `derived`, `multi-valued` <br> (only partially supported with SQL generation) |
-| Generalization (EER) | ✔️ | ✔️ | ✔️ | Allows entities to inherit attributes from another entity |
+| Generalization (EER) | ✔️ | ✔️ | ✔️ | Lower-level entities inherit common attributes from a higher-level entity |
 | Aggregation (EER) | | | | |
 
 
