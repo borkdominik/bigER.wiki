@@ -2,6 +2,9 @@
 
 <br>
 
+The bigER modeling tool offers *Hybrid Modeling* of Entity Relationship models, allowing to create ER Diagrams either with a textual editor or by interacting with the corresponding graphical view. Both components are synchronized, however, the textual model acts the leading model, meaning the diagram is generated out of the textually specified model elements. 
+
+
 Features of the bigER Modeling Tool can be put into four different categories:
 - **ER Concepts** - ER model concepts supported by the language
 - **Textual Editor** - Smart editing features for the textual code editor (including supported LSP methods)
@@ -12,20 +15,20 @@ Features of the bigER Modeling Tool can be put into four different categories:
 
 ### ER Concepts
 
-| Concept  | Supported | Additional Info | 
-| --| :---: | -- |
-| **Basic Entity**  | ✔️ | `entity` |
-| Weak Entity | ✔️ | `weak entity`  |
-| Inheritance | ✔️ | `entity A extends B` |
-| **Binary Relationship**  | ✔️ | `relationship`<br> `A -> B` |
-| Ternary Relationship | ✔️ |  `A -> B -> C`  |
-| Recursive Relationship | ✔️ |  `A -> A`  |
-| Cardinality | ✔️ | `A[1] -> B[N]` (1:1, 1:N, N:N)  |
-| Min-Max Notation |  | For now: `A["0..1"]` -> `A["1..N"]` <br> (not supported with SQL generation) |
-| Partial/Full Participation |  | |
-| **Attribute** | ✔️ |  `name: datatype classification` |
-| Datatypes | ✔️ |  `string`, `int`, `double`, `boolean`, `datetime` |
-| Classifications | ✔️ |  `key`, `partial-key`, `optional`, `derived`, `multi-valued` |
+| Concept | Text | Diagram | Generator | Additional Info | 
+| ------- | :--: | :-----: | :-------: | --------------- |
+| **Entity**  | ✔️ | | | `entity` |
+| Weak Entity | ✔️ | | | `weak entity`  |
+| Inheritance | ✔️ | | | `entity A extends B` |
+| **Binary Relationship**  | ✔️ | | | `relationship`<br> `A -> B` |
+| Ternary Relationship | ✔️ | | | `A -> B -> C`  |
+| Recursive Relationship | ✔️ |  | | `A -> A`  |
+| Cardinality | ✔️ | | | `A[1] -> B[N]` (1:1, 1:N, N:N)  |
+| Min-Max Notation |  | | | For now: `A["0..1"]` -> `A["1..N"]` <br> (not supported with SQL generation) |
+| Partial/Full Participation | | | | |
+| **Attribute** | ✔️ | | | `name: datatype classification` |
+| Datatypes | ✔️ | | | `string`, `int`, `double`, `boolean`, `datetime` |
+| Classifications | ✔️ | | | `key`, `partial-key`, `optional`, `derived`, `multi-valued` |
 
 > See the [Language Documentation](https://github.com/borkdominik/bigER/wiki/Language-Documentation) for more details.
 
