@@ -17,18 +17,21 @@ Features of the bigER Modeling Tool can be put into four different categories:
 
 | Concept | Text | Diagram | Generator | Additional Info | 
 | ------- | :--: | :-----: | :-------: | --------------- |
-| **Entity**  | ✔️ | | | `entity` |
-| Weak Entity | ✔️ | | | `weak entity`  |
-| Inheritance | ✔️ | | | `entity A extends B` |
-| **Binary Relationship**  | ✔️ | | | `relationship`<br> `A -> B` |
-| Ternary Relationship | ✔️ | | | `A -> B -> C`  |
-| Recursive Relationship | ✔️ |  | | `A -> A`  |
-| Cardinality | ✔️ | | | `A[1] -> B[N]` (1:1, 1:N, N:N)  |
-| Min-Max Notation |  | | | For now: `A["0..1"]` -> `A["1..N"]` <br> (not supported with SQL generation) |
+| **Entity**  | ✔️ | ✔️ | ✔️ | Basic entity <br> (primary key required) |
+| Weak Entity | ✔️ | ✔️ | ✔️ | Existence depends on another entity <br> (additional partial key required)  | 
+| **Binary Relationship**  | ✔️ | ✔️ | ✔️ | `A -> B` |
+| Ternary Relationship | ✔️ | ✔️ | ✔️ | `A -> B -> C`  |
+| Recursive Relationship | ✔️ | ✔️ | ✔️ | `A -> A`  |
+| **Cardinality** | ✔️ | ✔️ | 〰️ | Can be `1:1`, `1:N`, `N:1`, `N:N` <br> Custom values within `"` or `'`, e.g. `A["0..1"] -> A["1..N"]` <br> (Custom cardinality is not supported with SQL generation |
+| Min-Max |  | | | Alternative notation for cardinality |
 | Partial/Full Participation | | | | |
-| **Attribute** | ✔️ | | | `name: datatype classification` |
-| Datatypes | ✔️ | | | `string`, `int`, `double`, `boolean`, `datetime` |
-| Classifications | ✔️ | | | `key`, `partial-key`, `optional`, `derived`, `multi-valued` |
+| **Attributes** | ✔️ | ✔️ | ✔️  | Can be declared for entities or relationships <br> (Relationship attributes are only visible in the diagram on hover)  |
+| Keys | ✔️ | ✔️ | ✔️ | `key` (primary key) and `partial-key` (for weak entities) |
+| Datatypes | ✔️ | ✔️ | ✔️ | `string`, `int`, `double`, `boolean`, `datetime` |
+| Attribute Classifications | ✔️ | ✔️ | 〰️ | `key`, `optional`, `derived`, `multi-valued` <br> (only partially supported with SQL generation) |
+| Generalization (EER) | ✔️ | ✔️ | ✔️ | Allows entities to inherit attributes from another entity |
+| Aggregation (EER) | | | | |
+
 
 > See the [Language Documentation](https://github.com/borkdominik/bigER/wiki/Language-Documentation) for more details.
 
