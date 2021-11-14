@@ -1,4 +1,4 @@
-> ### ⚠️ This page is still work in progress and might contain outdated information or change over time.
+> ### ⚠️ This page is still work in progress.
 
 <br>
 
