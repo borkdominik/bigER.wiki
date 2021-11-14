@@ -36,7 +36,7 @@ Features of the bigER Modeling Tool are summarized in four different sections:
 
 ### Textual Editor
 
-The textual editor offers both declarative and programmatic language features. Declarative language features are realized through configuration files, while the programmatic language features are offered by a language server communicating through the [*Language Server Protocol (LSP)*](https://microsoft.github.io/language-server-protocol/).
+The textual editor contains various language features to assist in creating correct ER models and are categorized as either *declarative* or *programmatic*. Declarative language features are realized through configuration files, while the programmatic language features are offered by a language server communicating through the [Language Server Protocol (LSP)](https://microsoft.github.io/language-server-protocol/).
 
 #### Declarative language features 
 
