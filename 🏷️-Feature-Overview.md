@@ -3,10 +3,10 @@
 <br>
 
 Features of the bigER Modeling Tool are summarized in four different sections:
-- [**ER Concepts**](er-concepts), displaying support for concepts of the ER model within the different components 
-- **Textual Editor**, containing smart editing features for the textual code editor (including supported LSP methods)
-- **Diagram**, showing how the model elements are rendered graphically and possible interactions
-- **Generator** 
+- [**ER Concepts**](#er-concepts), displaying support for concepts of the ER model within the different components 
+- [**Textual Editor**](#textual-editor), containing smart editing features for the textual code editor (including supported LSP methods)
+- [**Diagram**](#diagram), showing how the model elements are rendered graphically and possible interactions
+- [**Generator**](#generator) 
 
 <br>
 
