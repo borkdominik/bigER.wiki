@@ -1,4 +1,58 @@
-> ### ⚠️ This page is still work in progress
+> ### ⚠️ This page is still work in progress, for now, please use the example below to get started:
+
+<details>
+  <summary>example.erd (click to expand)</summary>
+
+```
+erdiagram University
+generateSql
+
+entity Person {
+    full_name: string key
+    birthday: datetime
+    age: int derived
+}
+
+entity Student extends Person {
+    matr_nr: int key
+    undergraduate: boolean
+}
+
+entity Course {
+    course_id: int key
+    title: string
+}
+
+weak entity Lecture {
+    lect_nr: int partial-key
+}
+
+weak relationship contains {
+    Course[1] -> Lecture[N]
+}
+
+entity Professor extends Person {
+    pers_nr: int key
+}
+
+entity Publication {
+    pub_id: int key
+    title: string
+    research_area: string optional
+}
+
+relationship takes_exam {
+    Course[N] -> Professor[1] -> Student[N]
+    points: double
+}
+
+relationship publishes {
+    Publication[N] -> Professor[N]
+}
+```
+</details>
+
+
 
 <br>
 
