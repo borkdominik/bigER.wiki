@@ -1,4 +1,4 @@
-> ### ⚠️ This page is still work in progress, for now, please use the example below to get started:
+> ⚠️ This page is still work in progress, for now, please use the example below to get started:
 
 <details>
   <summary>example.erd (click to expand)</summary>
@@ -56,27 +56,34 @@ relationship publishes {
 
 <br>
 
-## General
- 
-The header has to include the `erdiagram` keyword followed by a name for the model. To enable SQL code generation use the `generateSql` flag next.
+# Syntax
 
+
+
+## Header
+
+Each `.erd` file is required to have a header located at the top. The basic header consists of the `erdiagram` keyword followed by a name for the model. 
+
+```java
+// Basic Header
+erdiagram name {
+   generate=sql
+} 
 ```
-erdiagram University
-generateSql
+
+The header can be further extended with options. Only supported so far is the `generate` option with the values 'sql' or 'off'. By default the value is set to 'off'. 
+
+```java
+// Header with option
+erdiagram name {
+   generate=sql
+}
+
 ```
 <br>
 
 **Comments**  
-Both single-line and multi-line comments are supported.
 
-```
-// Single-line comment
-
-/* 
-   Multi-line
-   comment
-*/
-```
 <br>
 
 ## Entity
@@ -152,3 +159,16 @@ The following datatypes can be used:
 * `partial-key` (only for weak entities)
 * `optional`
 * `derived`
+
+## Comments
+
+Both, single-line and multi-line comments are supported.
+
+```java
+// Single-line comment
+
+/* 
+   Multi-line
+   comment
+*/
+```
