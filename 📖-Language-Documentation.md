@@ -56,48 +56,54 @@ relationship publishes {
 
 <br>
 
-# Syntax
+Elements:
+- Header and Options
+- Entity
+- Relationship
+- Attribute
+- Comment
 
 
-
-## Header
+## Header and Options
 
 Each `.erd` file is required to have a header located at the top. The basic header consists of the `erdiagram` keyword followed by a name for the model. 
 
 ```java
 // Basic Header
-erdiagram name {
-   generate=sql
-} 
+erdiagram name
 ```
 
-The header can be further extended with options. Only supported so far is the `generate` option with the values 'sql' or 'off'. By default the value is set to 'off'. 
+The header can be further extended with options. Only supported so far is the `generate` option with the value `sql`. By default the value is set to `off`. 
 
 ```java
-// Header with option
+// Header with generate option
 erdiagram name {
    generate=sql
 }
 
 ```
 <br>
-
-**Comments**  
 
 <br>
 
 ## Entity
  
-Entities are created with the `entity` keyword followed by a unique name and can contain [Attributes](##Attributes) within curly braces.
+Entities are created with the `entity` keyword followed by a name and optionally contain [Attributes](##Attributes) within curly braces. Note that names for entities have to be unique within a file.
  
 ```
+// Entity without attributes
+entity Basic
+
+// Entity with attributes
 entity Student {
    student_id: int key
 }
 ```
-<br>
 
 **Weak entities**
+
+Entities can be further classified as `weak`, meaning their existence depends on another (strong) entity. This requires the weak entity to contain a partial key and the 
+
 
 **Inheritance**
 
