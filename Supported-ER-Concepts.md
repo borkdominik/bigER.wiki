@@ -1,4 +1,4 @@
-✅ Supported - ⏺ Partly supported - ❌ Not supported
+> ✅ Supported / ⏺ Partly supported / ❌ Not supported
 
 | ER Concept    | Textual       | Graphical | Generator | Additional information
 | ------------- |:-------------:| :--------:| :-------: | ------------
