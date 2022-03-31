@@ -1,4 +1,8 @@
-> ✅ Supported / ⏺ Partly supported / ❌ Not supported
+
+
+> ✅ - Supported  
+⏺ - Partly supported  
+❌ - Not supported
 
 | ER Concept    | Textual       | Graphical | Generator | Additional information
 | ------------- |:-------------:| :--------:| :-------: | ------------
@@ -26,3 +30,9 @@
 | **EER Concepts**          | | | |
 | Generalisation            | ✅ | ✅ | ✅ | 
 | Aggregation               | ❌ | ❌ | ❌ |
+
+<br>
+
+
+
+For more information and how to use the concepts see the [Language Documentation](https://github.com/borkdominik/bigER/wiki/Language-Documentation).
