@@ -2,12 +2,18 @@
 
 # bigER Wiki
 
-[[Home]]
+**[[Wiki Home]]**
 
 ### User Guide 
 
+- [[Getting Started]]
 - [[Language Guide]]
-- [[ER Concepts]]
+- [[VS Code Support]]
 
 
 ### Developer Guide 
+
+- [[Building the Project]]
+- [[Contributing]]
+   - [[Pull Request]]
+   - [[Code Style Guide]]
