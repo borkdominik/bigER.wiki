@@ -2,6 +2,24 @@
 
 <!-- <img src="./images/full-syntax-graph.png"/> -->
 
+**Table of Contents**
+- [Comments](#comments)
+- [Model](#model)
+   - [Header](#header)
+   - [Options](#options)
+      - [Generate](#generate)
+      - [Notation](#notation)
+- [Entity](#entity)
+   - [Weak Entity](#weak-entity)
+   - [Inheritance](#inheritance)
+- [Attributes](#attributes)
+   - [DataType](#datatype)
+   - [Classifiers](#classifiers)
+- [Relationship](#relationship)
+  - [Degree](#degree)
+  - [Cardinality](#cardinality)
+
+
 ## Comments
 
 ```java
@@ -14,24 +32,29 @@
 
 ## Model
 
-Each ER model requires a header that is located at the top of every `.erd` file. The header includes the `erdiagram` keyword with a name for the model.
+
+### Header
+
+Each ER model requires a header that is located at the top and requires the `erdiagram` keyword with a *name* for the model.
+
 
 <img src="./images/header-syntax.png" height="120px"/>
 
 **Example**
-```json
+```JAVA
 erdiagram ModelName
-
-// -- Options
 generate=off // optional
 notation=default // optional
 
-// -- Entities and Relationships
+// Entities and Relationships...
+
 ```
 
 
 
-### Generate
+### Options
+
+#### Generate
 
 Controls the Code Generator.
 
@@ -44,7 +67,7 @@ Controls the Code Generator.
 | `off`  | Turns the code generator off.   |
 | `sql`  | Generate SQL tables in form of `CREATE TABLE` statements.  |
 
-### Notation
+#### Notation
 
 Changes the notation of the corresponding ER diagram.
 
@@ -73,7 +96,7 @@ Entities are specified through the `entity` keyword followed with a *name* (idea
 
 <img src="./images/entity-syntax.png" height="75px"/>
 
-```json
+```
 // -- Basic Entity
 entity Basic {}
 
@@ -86,7 +109,7 @@ entity WithAttr {
 
 ### Weak Entity
 
-```json
+```
 entity StrongEntity {
     attr key
 }
@@ -122,7 +145,7 @@ entity Car extends Vehicle {
 
 <img src="./images/attribute-syntax.png" height="60px"/>
 
-```json
+```java
 // -- Basic
 attr
 
@@ -144,13 +167,13 @@ attr derived
 attr multi-valued
 ```
 
-## DataType
+### DataType
 
 <img src="./images/datatype-syntax.png" height="60px"/>
 
-## Attribute Type
+### Classifiers
 
-| Type  | Description  |
+| Classifier  | Description  |
 |---|---|
 | `none`  | Simple |
 | `key`  | Key attributes uniquely identify entities |
@@ -161,5 +184,70 @@ attr multi-valued
 
 ## Relationship
 
+**Relationship**
+
+```
+weak? relationship ID { RE -> RE -> RE }
+```
 <img src="./images/relationship-syntax.png" height="120px"/>
+
+**RelationEntity**
+```
+Entity[ CARDINALITY | "STRING" ]
+```
+<img src="./images/relationEntity-syntax.png" height="130px"/>
+
+```
+relationship Rel1 { }
+
+relationship Rel2 { 
+    attr
+}
+
+relationship Rel3 { 
+    E1
+    attr
+}
+```
+
+### Degree
+
+The degree *n* refers to the amount of entities participating in a relationship, which can be *binary* (*n*=2) or *ternary* (*n*=3). There is also the option for self-references through a  *recursive relationship*.  
+
+
+```
+relationship Binary {
+    E1 -> E2
+}
+
+relationship Ternary {
+    E1 -> E2 -> E3 
+}
+
+relationship Recursive {
+    E1 -> E1
+}
+```
+
+
+### Cardinality
+
+
+```
+relationship OneToOne {
+    E1 [1] -> E2 [1]
+}
+
+relationship OneToMany {
+    E1 [1] -> E2 [N]
+}
+
+relationship ManyToMany {
+    E1 [N] -> E2 [N]
+}
+
+relationship Custom {
+    E1 ["custom"] -> E2 ["(1, *)"]
+}
+```
 
