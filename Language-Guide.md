@@ -38,11 +38,14 @@
 // Header
 erdiagram ModelName
 
-// Options
-generate=off // optional
-notation=default // optional
+// Options (optional)
+generate=off
+notation=default
 
-// Entities and Relationships ...
+// Entities and Relationships
+entity E1 { }
+entity E2 { }
+relationship R { E1 -> E2 }  
 ```
 
 ### Generator
