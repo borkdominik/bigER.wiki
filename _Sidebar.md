@@ -1,19 +1,19 @@
-![bigER Logo](https://github.com/borkdominik/bigER/blob/main/extension/media/logo.png)
+![Logo](https://github.com/borkdominik/bigER/blob/main/extension/media/logo.png)
 
 # bigER Wiki
 
-**[[Home]]**
+### [[Home]]
 
-### User Guide 
+### [[User Guide]] 
 
 - [[Getting Started]]
-- [[Language Guide]]
+- [[Language]]
+- [[Examples]]
 - [[VS Code Support]]
 
 
-### Developer Guide 
+### [[Developer Guide]]
 
-- [[Building the Project]]
 - [[Contributing]]
-   - [[Pull Request]]
-   - [[Code Style Guide]]
+- [[Build Instructions]]
+- [[Coding Guidelines]]
