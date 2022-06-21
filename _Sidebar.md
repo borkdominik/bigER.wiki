@@ -6,5 +6,8 @@
 
 ### User Guide 
 
+- [[Language Guide]]
+- [[ER Concepts]]
+
 
 ### Developer Guide 
