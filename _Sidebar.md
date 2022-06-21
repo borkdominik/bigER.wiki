@@ -2,7 +2,7 @@
 
 # bigER Wiki
 
-**[[Wiki Home]]**
+**[[Home]]**
 
 ### User Guide 
 
