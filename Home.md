@@ -1,1 +1,1 @@
-Welcome to the bigER wiki!
+Welcome to the Wiki of the bigER Modeling Tool! For navigating the available pages, see the sidebar to the right. 
