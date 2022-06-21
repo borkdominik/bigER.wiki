@@ -1,8 +1,7 @@
-# Language Guide
 
 <!-- <img src="./images/full-syntax-graph.png"/> -->
 
-**Table of Contents**  
+# Table of Contents
 - [Comments](#comments)  
 - [ER Model](#er-model)
    - [Generator](#generator)
