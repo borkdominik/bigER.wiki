@@ -4,11 +4,9 @@
 
 **Table of Contents**  
 - [Comments](#comments)  
-- [Model](#model)
-   - [Header](#header)
-   - [Options](#options)
-      - [Generate](#generate)
-      - [Notation](#notation)
+- [ER Model](#er-model)
+   - [Generator](#generator)
+   - [Notation](#notation)
 - [Entity](#entity)
    - [Weak Entity](#weak-entity)
    - [Inheritance](#inheritance)
@@ -30,15 +28,13 @@
 */
 ```
 
-## Model
+## ER Model
 
-Each ER model requires a header that is located at the top and includes the `erdiagram` keyword with a *name* for the model.
+<!-- Each ER model requires a header that is located at the top and includes the `erdiagram` keyword with a *name* for the model. -->
 
 <img src="./images/header-syntax.png" height="120px"/>
 
-
-**Example**
-```JAVA
+```java
 // Header
 erdiagram ModelName
 
@@ -50,31 +46,28 @@ notation=default // optional
 ```
 
 
-### Generate
+### Generator
 
-Controls the Code Generator.
+<!-- Controls the Code Generator. -->
 
 <img src="./images/generate-syntax.png" height="50px"/>
 
-**Options**
-
-| Option  | Description  |
+| Option | Description  |
 |---|---|
 | `off`  | Turns the code generator off.   |
 | `sql`  | Generate SQL tables in form of `CREATE TABLE` statements.  |
 
 
 
-<!-- NOTATION -->
 ### Notation
 
-Changes the notation of the corresponding ER diagram.
+<!-- Changes the notation of the corresponding ER diagram. -->
 
 <img src="./images/notation-syntax.png" height="50px"/>
 
 **Options**
 
-| Notation  | Description  |
+| Option  | Description  |
 |---|---|
 | `default`  | Default Notation  |
 | `chen`  | Chen Notation |
@@ -84,14 +77,12 @@ Changes the notation of the corresponding ER diagram.
 | `uml` | UML Notation |
 
 
-
 ## Entity
 
-Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces.
+<!-- Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces. -->
 
 <img src="./images/entity-syntax.png" height="75px"/>
 
-**Examples**
 ```java
 // Basic Entity
 entity Basic {}
@@ -136,28 +127,21 @@ entity Car extends Vehicle {
 ```
 
 
-
 ## Attributes
 
 <img src="./images/attribute-syntax.png" height="60px"/>
 
 ```java
-// -- Basic
+// Basic
 attr
 
-// -- Datatype
+// Datatype
 attr: VARCHAR(255)
 attr : integer
 
-// -- Key
+// Classifiers
 attr key
-attr: INTEGER key
-
-// -- Partial Key
 attr partial-key 
-attr: INTEGER partial-key
-
-// -- Other Types
 attr optional
 attr derived
 attr multi-valued
@@ -167,7 +151,7 @@ attr multi-valued
 
 <img src="./images/datatype-syntax.png" height="60px"/>
 
-### Classifiers
+### Classifier
 
 | Classifier  | Description  |
 |---|---|
@@ -180,17 +164,18 @@ attr multi-valued
 
 ## Relationship
 
+<!--
 **Relationship**
+```weak? relationship ID { RE -> RE -> RE }```
+-->
 
-```
-weak? relationship ID { RE -> RE -> RE }
-```
 <img src="./images/relationship-syntax.png" height="120px"/>
-
+<!--
 **RelationEntity**
 ```
 Entity[ CARDINALITY | "STRING" ]
 ```
+-->
 <img src="./images/relationEntity-syntax.png" height="130px"/>
 
 
@@ -212,8 +197,7 @@ relationship Rel3 {
 
 ### Degree
 
-The degree *n* refers to the amount of entities participating in a relationship, which can be *binary* (*n*=2) or *ternary* (*n*=3). There is also the option for self-references through a  *recursive relationship*.  
-
+<!-- The degree *n* refers to the amount of entities participating in a relationship, which can be *binary* (*n*=2) or *ternary* (*n*=3). There is also the option for self-references through a  *recursive relationship*.-->
 
 ```
 relationship Binary {
@@ -231,7 +215,6 @@ relationship Recursive {
 
 
 ### Cardinality
-
 
 ```
 relationship OneToOne {
