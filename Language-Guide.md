@@ -32,7 +32,7 @@
 
 <!-- Each ER model requires a header that is located at the top and includes the `erdiagram` keyword with a *name* for the model. -->
 
-<img src="./images/header-syntax.png" height="120px"/>
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/header-syntax.png" width="50%"/>
 
 ```java
 // Header
@@ -45,12 +45,11 @@ notation=default // optional
 // Entities and Relationships ...
 ```
 
-
 ### Generator
 
 <!-- Controls the Code Generator. -->
 
-<img src="./images/generate-syntax.png" height="50px"/>
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/generate-syntax.png" width="25%"/>
 
 | Option | Description  |
 |---|---|
@@ -63,9 +62,7 @@ notation=default // optional
 
 <!-- Changes the notation of the corresponding ER diagram. -->
 
-<img src="./images/notation-syntax.png" height="50px"/>
-
-**Options**
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/notation-syntax.png" width="25%"/>
 
 | Option  | Description  |
 |---|---|
@@ -81,7 +78,7 @@ notation=default // optional
 
 <!-- Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces. -->
 
-<img src="./images/entity-syntax.png" height="75px"/>
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/entity-syntax.png" width="60%"/>
 
 ```java
 // Basic Entity
@@ -129,7 +126,7 @@ entity Car extends Vehicle {
 
 ## Attributes
 
-<img src="./images/attribute-syntax.png" height="60px"/>
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/attribute-syntax.png" width="40%"/>
 
 ```java
 // Basic
@@ -149,7 +146,7 @@ attr multi-valued
 
 ### DataType
 
-<img src="./images/datatype-syntax.png" height="60px"/>
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/datatype-syntax.png" width="25%"/>
 
 ### Classifier
 
@@ -164,36 +161,9 @@ attr multi-valued
 
 ## Relationship
 
-<!--
-**Relationship**
-```weak? relationship ID { RE -> RE -> RE }```
--->
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationship-syntax.png" width="75%"/>
 
-<img src="./images/relationship-syntax.png" height="120px"/>
-<!--
-**RelationEntity**
-```
-Entity[ CARDINALITY | "STRING" ]
-```
--->
-<img src="./images/relationEntity-syntax.png" height="130px"/>
-
-
-<!-- 
-**Examples**
-```
-relationship Rel1 { }
-
-relationship Rel2 { 
-    attr
-}
-
-relationship Rel3 { 
-    E1
-    attr
-}
-```
--->
+<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationEntity-syntax.png" width="25%"/>
 
 ### Degree
 
