@@ -2,8 +2,8 @@
 
 <!-- <img src="./images/full-syntax-graph.png"/> -->
 
-**Table of Contents**
-- [Comments](#comments)
+**Table of Contents**  
+- [Comments](#comments)  
 - [Model](#model)
    - [Header](#header)
    - [Options](#options)
@@ -32,29 +32,25 @@
 
 ## Model
 
-
-### Header
-
-Each ER model requires a header that is located at the top and requires the `erdiagram` keyword with a *name* for the model.
-
+Each ER model requires a header that is located at the top and includes the `erdiagram` keyword with a *name* for the model.
 
 <img src="./images/header-syntax.png" height="120px"/>
 
+
 **Example**
 ```JAVA
+// Header
 erdiagram ModelName
+
+// Options
 generate=off // optional
 notation=default // optional
 
-// Entities and Relationships...
-
+// Entities and Relationships ...
 ```
 
 
-
-### Options
-
-#### Generate
+### Generate
 
 Controls the Code Generator.
 
@@ -67,7 +63,10 @@ Controls the Code Generator.
 | `off`  | Turns the code generator off.   |
 | `sql`  | Generate SQL tables in form of `CREATE TABLE` statements.  |
 
-#### Notation
+
+
+<!-- NOTATION -->
+### Notation
 
 Changes the notation of the corresponding ER diagram.
 
@@ -86,21 +85,18 @@ Changes the notation of the corresponding ER diagram.
 
 
 
-
-
-
-
 ## Entity
 
-Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Curly braces following the name are required and can include *attributes* (go to Section). 
+Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces.
 
 <img src="./images/entity-syntax.png" height="75px"/>
 
-```
-// -- Basic Entity
+**Examples**
+```java
+// Basic Entity
 entity Basic {}
 
-// -- with Attributes
+// Entity with Attributes
 entity WithAttr { 
     attr1 key
     attr2
@@ -197,6 +193,9 @@ Entity[ CARDINALITY | "STRING" ]
 ```
 <img src="./images/relationEntity-syntax.png" height="130px"/>
 
+
+<!-- 
+**Examples**
 ```
 relationship Rel1 { }
 
@@ -209,6 +208,7 @@ relationship Rel3 {
     attr
 }
 ```
+-->
 
 ### Degree
 
