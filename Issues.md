@@ -1,7 +1,14 @@
-Issues of the project are [tracked on GitHub](https://github.com/borkdominik/bigER/issues) and organized in the [Project Board](https://github.com/borkdominik/bigER/projects?type=new).
+All project issues are tracked in the [Issue Tracker](https://github.com/borkdominik/bigER/issues) and organized in the [Project Board](https://github.com/borkdominik/bigER/projects?type=new).
 
+Filters:
 - [Open issues](https://github.com/borkdominik/bigER/issues?q=is%3Aopen+is%3Aissue)
 - [Closed issues](https://github.com/borkdominik/bigER/issues?q=is%3Aissue+is%3Aclosed)
+
+## Worklow
+
+The image below describes how issues are managed and their transitions to other states.
+
+![Issue Workflow](https://www.plantuml.com/plantuml/png/JO-_Ri8m4CRtUueReL9KbJ524LAxjI9IrOqo6EU0A_OvoZcal7sTf25izlT7l_is6aqJM-y0qYiIbZK9vlXX3kHo3Ea7kwSzPiNaRAb3Lcq9fefzmVNQdWDRAWeOOYcUr1pjcUm53pSCdL03ISkIzHhao8sdAYLsvViUlmML8heUghY8jvgMQAH2puuq1g6XMk0d_P2DOt5RVk5_kMfhnxQ_vHbPhiPnbLvTa8X7_WMOWJt-BR2SC9-eHfLFGhJG9S3ePGFgojIb6FlQaIU968rUzBvwzRXwJ0-xLv2iaICqB-pL6VvuFi26f6gz-mC0)
 
 ## Issue Templates
 
