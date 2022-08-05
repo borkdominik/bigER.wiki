@@ -2,4 +2,4 @@
 
 The Wiki includes documentation of the project and serves as a knowledge base. 
 
-See the sidebar to the right, to navigate through the available pages.
+See the sidebar to the right to navigate through the available pages.
