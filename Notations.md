@@ -1,12 +1,11 @@
-Currently, bigER supports the following notations:
-- `default`
-- `bachman`
-- `crowsfoot`
-- `chen`
-- `minmax`
-- `uml`
+Supported Notations:
+- [Bachman](#bachman)
+- [Crow's Foot](#crows-foot)
+- [Chen](#chen)
+- [Min-Max](#min-max)
+- [UML](#uml)
 
-Example for specifying the notation in the header of `.erd` files:
+The notation can be changed in the header of `.erd` files:
 
 ```java
 erdiagram Example
@@ -28,30 +27,29 @@ notation=default
 
 ## Bachman
 
-**Cardinalities**
 
-| Syntax | Description  |
-| ------ | ------------ |
-| `A[0]`   | Zero or One  |
-| `A[0+]`  | Zero or More |
-| `A[1]` | One and only One|
-| `A[1+]`| One or More |
-
-
-**Examples**
+| Syntax | Description  | Diagram |
+| ------ | ------------ | ------- |
+| `A[0]`  | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-zero.png" width="350" height="100"> |
+| `A[0+]`  | ? |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-zero-plus.png" width="350" height="100">|
+| `A[1]` | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-one.png" width="350" height="100"> |
+| `A[1+]`   | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-one-plus.png" width="350" height="100"> |
 
 
 ## Crow's Foot
 
-**Cardinalities**
+| Syntax | Description  | Diagram |
+| ------ | ------------ | ------- |
+| `A[?]`  | Zero or One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-zero-or-one.png" width="250" height="100"> |
+| `A[0+]`  | Zero or More |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-zero-or-more.png" width="250" height="100">|
+| `A[1]` | One and only One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-one-or-one.png" width="250" height="100"> |
+| `A[1+]`   | One or More | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-one-or-more.png" width="250" height="100"> |
+
+## Chen
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A[0+]`  | Zero or More |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-zero-or-more.png" width="200" height="100">|
-| `A[?]`  | Zero or One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-zero-or-one.png" width="200" height="100">|
-| `A[1]` | One and only One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one-or-one.png" width="200" height="100"> |
-| `A[1+]`   | One or More  | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one-or-more.png" width="200" height="100"> |
-
-
+| `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one.png" width="350" height="100"> |
+| `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-many.png" width="350" height="100">|
 
 
