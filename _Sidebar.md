@@ -6,8 +6,8 @@
 **[[Home]]**
 
 **Usage**
-- [[ER Language]]
-- [[Supported Notations]]
+- [[Language]]
+- [[Notations]]
 
 
 **Development**
