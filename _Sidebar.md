@@ -5,12 +5,10 @@
 **[[Home]]**
 
 **Usage**
-- [[Getting Started]]
 - [[ER Language]]
 - [[Supported Notations]]
 
 
 **Development**
-- [[Build]]
 - [[Issues]]
 - [[Contributing]]
