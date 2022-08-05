@@ -1,4 +1,4 @@
-The notation can be changed by specifying `notation` with a concrete value in the header of an ER model. Currently, the following notations are supported:
+Currently, bigER supports the following notations:
 - `default`
 - `bachman`
 - `crowsfoot`
@@ -6,14 +6,52 @@ The notation can be changed by specifying `notation` with a concrete value in th
 - `minmax`
 - `uml`
 
-Example header for an ER model:
+Example for specifying the notation in the header of `.erd` files:
 
-```
+```java
 erdiagram Example
-generate=off
-notation=default // Specify notation (generate/notation can be in any order)
 
-...
+// options can be in any order
+generate=off   
+notation=default
+
+// elements ...
 ```
+
+> The `default` option is used if the notation is not specified.
+
+
+## Default
+
+
+
+
+## Bachman
+
+**Cardinalities**
+
+| Syntax | Description  |
+| ------ | ------------ |
+| `A[0]`   | Zero or One  |
+| `A[0+]`  | Zero or More |
+| `A[1]` | One and only One|
+| `A[1+]`| One or More |
+
+
+**Examples**
+
+
+## Crow's Foot
+
+**Cardinalities**
+
+| Syntax | Description  |
+| ------ | ------------ |
+| `A[0]`   | Zero or One  |
+| `A[0+]`  | Zero or More |
+| `A[1]` | One and only One|
+| `A[1+]`| One or More |
+
+
 
 
