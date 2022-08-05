@@ -1,4 +1,4 @@
-
+The table below provides an overview of the supported ER concepts in bigER.
 
 > ✅ - Supported  
 ⏺ - Partly supported  
@@ -35,4 +35,4 @@
 
 
 
-For more information and how to use the concepts see the [Language Documentation](https://github.com/borkdominik/bigER/wiki/Language-Documentation).
+For more information on how to use the concepts, see the [Language Documentation](https://github.com/borkdominik/bigER/wiki/Language).
