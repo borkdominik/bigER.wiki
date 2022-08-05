@@ -8,6 +8,7 @@
 **Usage**
 - [[Language]]
 - [[Notations]]
+- [[Supported ER Concepts]]
 
 
 **Development**
