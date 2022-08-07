@@ -17,15 +17,13 @@
 - [Comments](#comments)  
 
 
-
+<br>
 
 ## ER Model
 
 ER models are specified in `.erd` files with the `erdiagram` keyword and a *model name*. 
 
 After the header follow *options* for changing the [generator](#generator) or [notation](#notation) before the specification of *model elements*. 
-
-<br>
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
@@ -51,9 +49,7 @@ relationship R { E1 -> E2 }
 
 ### Generator
 
-The `generate` option enables the code generator. By default it is set to `off`.
-
-<br>
+The `generate` option enables the code generator.
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
@@ -72,11 +68,9 @@ The `generate` option enables the code generator. By default it is set to `off`.
 
 ### Notation
 
-The `notation` option changes the representation in the ER diagram to a specific notation. By default, it is set to `default`. 
+The `notation` option changes the representation in the ER diagram to a specific notation. 
 
 See [Notations](https://github.com/borkdominik/bigER/wiki/Notations) for more information. 
-
-<br>
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
@@ -97,11 +91,7 @@ See [Notations](https://github.com/borkdominik/bigER/wiki/Notations) for more in
 
 ## Entity
 
-An `entity` includes a *name* and [attributes](#attributes) within curly braces. Entities can be declared [weak](#weak-entity) and [extend](#inheritance) other entities.
-
-<!-- Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces. -->
-
-<br>
+An `entity` includes a *name* and [attributes](#attributes) within curly braces. 
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
@@ -122,6 +112,9 @@ entity WithAttr {
 <br>
 
 ### Weak Entity
+
+The preceding `weak` keyboard defines a weak entity. While a `key` attribute is used in strong entities, weak entities use a `partial-key` for identification. The dependency is declared with an additional `weak relationship`. 
+
 
 ```
 entity StrongEntity {
@@ -157,7 +150,11 @@ entity Car extends Vehicle {
 
 ## Attributes
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/attribute-syntax.png" width="40%"/>
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/attribute-syntax.png" width="40%"/>
+</details>
+
 
 ```java
 // Basic
@@ -175,9 +172,16 @@ attr derived
 attr multi-valued
 ```
 
+<br>
+
 ### DataType
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/datatype-syntax.png" width="25%"/>
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/datatype-syntax.png" width="25%"/>
+</details>
+
+<br>
 
 ### Classifier
 
@@ -190,11 +194,18 @@ attr multi-valued
 | `derived` | Can be derived from another attribute (e.g., *age* from *birthday*) |
 | `multi-valued` | UML Notation |
 
+<br>
+
 ## Relationship
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationship-syntax.png" width="75%"/>
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationship-syntax.png" width="75%"/>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationEntity-syntax.png" width="25%"/>
+</details>
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/relationEntity-syntax.png" width="25%"/>
+
+<br>
 
 ### Degree
 
@@ -214,6 +225,7 @@ relationship Recursive {
 }
 ```
 
+<br>
 
 ### Cardinality
 
@@ -234,6 +246,8 @@ relationship Custom {
     E1 ["custom"] -> E2 ["(1, *)"]
 }
 ```
+
+<br>
 
 ## Comments
 
