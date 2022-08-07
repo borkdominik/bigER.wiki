@@ -3,17 +3,17 @@ This page describes how the language of bigER can be used for ER modeling.
 
 **Table of Contents**
 1. [ER Model](#er-model)
-   1.1 [Generator](#generator)
-   1.2 [Notation](#notation)
+   - [Generator](#generator)
+   - [Notation](#notation)
 2. [Entity](#entity)
-   2.1 [Weak Entity](#weak-entity)
-   2.2 [Inheritance](#inheritance)
+   - [Weak Entity](#weak-entity)
+   - [Inheritance](#inheritance)
 3. [Attributes](#attributes)
-   3.1 [Datatype](#datatype)
-   3.2 [Classifier](#classifier)
+   - [Datatype](#datatype)
+   - [Classifier](#classifier)
 4. [Relationship](#relationship)
-   4.1 [Degree](#degree)
-   4.2 [Cardinality](#cardinality)
+   - [Degree](#degree)
+   - [Cardinality](#cardinality)
 5. [Comments](#comments)
 
 <br>
