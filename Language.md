@@ -1,21 +1,40 @@
 
 <!-- <img src="./images/full-syntax-graph.png"/> -->
 
-# Table of Contents
-- [ER Model](#er-model)
-   - [Generator](#generator)
-   - [Notation](#notation)
-- [Entity](#entity)
-   - [Weak Entity](#weak-entity)
-   - [Inheritance](#inheritance)
-- [Attributes](#attributes)
-   - [DataType](#datatype)
-   - [Classifiers](#classifiers)
-- [Relationship](#relationship)
-  - [Degree](#degree)
-  - [Cardinality](#cardinality)
-- [Comments](#comments)  
-
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+       <a href="#er-model">ER</a>
+       <ol>
+          <li><a href="#generator">Generator</a></li>
+          <li><a href="#notation">Notation</a></li>
+       </ol>
+    </li>
+    <li>
+       <a href="#entity">Entity</a>
+       <ol>
+          <li><a href="#weak-entity">Weak Entity</a></li>
+          <li><a href="#inheritance">Inheritance</a></li>
+       </ol>
+    </li>
+    <li>
+       <a href="#attributes">Attributes</a>
+       <ol>
+          <li><a href="#datatype">Datatype</a></li>
+          <li><a href="#classifier">Classifier</a></li>
+       </ol>
+    </li>
+    <li>
+       <a href="#relationship">Relationship</a>
+       <ol>
+          <li><a href="#degree">Degree</a></li>
+          <li><a href="#cardinality">Cardinality</a></li>
+       </ol>
+    </li>
+    <li><a href="#comments">Comments</a></li>
+  </ol>
+</details>
 
 <br>
 
@@ -174,7 +193,7 @@ attr multi-valued
 
 <br>
 
-### DataType
+### Datatype
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
