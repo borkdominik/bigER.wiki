@@ -21,42 +21,67 @@
 
 ## ER Model
 
-<!-- Each ER model requires a header that is located at the top and includes the `erdiagram` keyword with a *name* for the model. -->
+ER models are specified in `.erd` files with the `erdiagram` keyword and a *model name*. 
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/header-syntax.png" width="50%"/>
+After the header follow *options* for changing the [generator](#generator) or [notation](#notation) before the specification of *model elements*. 
+
+<br>
+
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/header-syntax.png" width="50%"/>
+</details>
 
 ```java
-// Header
-erdiagram ModelName
+// header
+erdiagram Name
 
-// Options (optional)
+// options, can be in any order
 generate=off
 notation=default
 
-// Entities and Relationships
-entity E1 { }
-entity E2 { }
+// model elements
+entity A { id key }
+entity B { id key }
 relationship R { E1 -> E2 }  
 ```
 
+<br>
+
+
 ### Generator
 
-<!-- Controls the Code Generator. -->
+The `generate` option enables the code generator. By default it is set to `off`.
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/generate-syntax.png" width="25%"/>
+<br>
+
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/generate-syntax.png" width="25%">
+</details>
 
 | Option | Description  |
 |---|---|
-| `off`  | Turns the code generator off.   |
+| `off` | Turns the code generator off.  |
 | `sql`  | Generate SQL tables in form of `CREATE TABLE` statements.  |
 
 
 
+<br>
+
+
 ### Notation
 
-<!-- Changes the notation of the corresponding ER diagram. -->
+The `notation` option changes the representation in the ER diagram to a specific notation. By default, it is set to `default`. 
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/notation-syntax.png" width="25%"/>
+See [Notations](https://github.com/borkdominik/bigER/wiki/Notations) for more information. 
+
+<br>
+
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/notation-syntax.png" width="25%"/>
+</details>
 
 | Option  | Description  |
 |---|---|
@@ -68,11 +93,20 @@ relationship R { E1 -> E2 }
 | `uml` | UML Notation |
 
 
+<br>
+
 ## Entity
+
+An `entity` includes a *name* and [attributes](#attributes) within curly braces. Entities can be declared [weak](#weak-entity) and [extend](#inheritance) other entities.
 
 <!-- Entities are specified through the `entity` keyword followed with a *name* (ideally in upper-case). Optionally, the preceeding `weak` keyword defines entities as *weak*, and entities can *extend* another entity to inherit the attributes when using `extends`. Attributes are defined within curly braces. -->
 
-<img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/entity-syntax.png" width="60%"/>
+<br>
+
+<details>
+  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/entity-syntax.png" width="60%"/>
+</details>
 
 ```java
 // Basic Entity
@@ -84,6 +118,8 @@ entity WithAttr {
     attr2
 }
 ```
+
+<br>
 
 ### Weak Entity
 
@@ -101,6 +137,7 @@ weak relationship depends {
 }
 ```
 
+<br>
 
 ### Inheritance
 
