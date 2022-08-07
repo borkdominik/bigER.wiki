@@ -62,8 +62,8 @@ notation=default
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A[min,max]`  | Between `min` and `max` value | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-1.png" width="350" height="100"> |
-| `A[min,*]`  | At least `min` value | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-2.png" width="350" height="100">|
+| `A[min,max]`  | Between `min` and `max` | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-1.png" width="350" height="100"> |
+| `A[min,*]`  | Between `min` and no bound | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-2.png" width="350" height="100">|
 
 
 ## UML
