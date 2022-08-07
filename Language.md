@@ -17,15 +17,7 @@
   - [Cardinality](#cardinality)
 
 
-## Comments
 
-```java
-// single-line comment
-
-/*
-    multi-line comment
-*/
-```
 
 ## ER Model
 
@@ -204,5 +196,17 @@ relationship ManyToMany {
 relationship Custom {
     E1 ["custom"] -> E2 ["(1, *)"]
 }
+```
+
+## Comments
+
+Single-line and multi-line comments are supported.
+
+```java
+// single-line comment
+
+/*
+    multi-line comment
+*/
 ```
 
