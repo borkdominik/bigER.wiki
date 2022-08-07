@@ -1,40 +1,20 @@
+This page describes how the language of bigER can be used for ER modeling.
 
-<!-- <img src="./images/full-syntax-graph.png"/> -->
 
-<details>
-  <summary>Table of Contents</summary>
-  <ol>
-    <li>
-       <a href="#er-model">ER</a>
-       <ol>
-          <li><a href="#generator">Generator</a></li>
-          <li><a href="#notation">Notation</a></li>
-       </ol>
-    </li>
-    <li>
-       <a href="#entity">Entity</a>
-       <ol>
-          <li><a href="#weak-entity">Weak Entity</a></li>
-          <li><a href="#inheritance">Inheritance</a></li>
-       </ol>
-    </li>
-    <li>
-       <a href="#attributes">Attributes</a>
-       <ol>
-          <li><a href="#datatype">Datatype</a></li>
-          <li><a href="#classifier">Classifier</a></li>
-       </ol>
-    </li>
-    <li>
-       <a href="#relationship">Relationship</a>
-       <ol>
-          <li><a href="#degree">Degree</a></li>
-          <li><a href="#cardinality">Cardinality</a></li>
-       </ol>
-    </li>
-    <li><a href="#comments">Comments</a></li>
-  </ol>
-</details>
+**Table of Contents**
+1. [ER Model](#er-model)
+   1.1 [Generator](#generator)
+   1.2 [Notation](#notation)
+2. [Entity](#entity)
+   2.1 [Weak Entity](#weak-entity)
+   2.2 [Inheritance](#inheritance)
+3. [Attributes](#attributes)
+   3.1 [Datatype](#datatype)
+   3.2 [Classifier](#classifier)
+4. [Relationship](#relationship)
+   4.1 [Degree](#degree)
+   4.2 [Cardinality](#cardinality)
+5. [Comments](#comments)
 
 <br>
 
