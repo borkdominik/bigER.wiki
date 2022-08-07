@@ -2,7 +2,6 @@
 <!-- <img src="./images/full-syntax-graph.png"/> -->
 
 # Table of Contents
-- [Comments](#comments)  
 - [ER Model](#er-model)
    - [Generator](#generator)
    - [Notation](#notation)
@@ -15,6 +14,7 @@
 - [Relationship](#relationship)
   - [Degree](#degree)
   - [Cardinality](#cardinality)
+- [Comments](#comments)  
 
 
 
