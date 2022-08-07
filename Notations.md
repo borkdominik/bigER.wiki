@@ -22,6 +22,12 @@ notation=default
 
 ## Default
 
+| Syntax | Description  | Diagram |
+| ------ | ------------ | ------- |
+| `A`  | None | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-none.png" width="300" height="100"> |
+| `A[1]`  | One |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-one.png" width="400" height="100">|
+| `A[N]` | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-many.png" width="400" height="100"> |
+| `A["abc"]`   | Custom | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-custom.png" width="400" height="100"> |
 
 
 
@@ -52,4 +58,15 @@ notation=default
 | `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one.png" width="350" height="100"> |
 | `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-many.png" width="350" height="100">|
 
+## Min Max
+
+| Syntax | Description  | Diagram |
+| ------ | ------------ | ------- |
+| `A[min,max]`  | Between `min` and `max` value | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-1.png" width="350" height="100"> |
+| `A[min,*]`  | At least `min` value | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-2.png" width="350" height="100">|
+
+
+## UML
+
+**⚠️ TODO**
 
