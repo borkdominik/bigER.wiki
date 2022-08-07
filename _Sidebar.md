@@ -1,7 +1,7 @@
 
+<img src="https://github.com/borkdominik/bigER/blob/main/extension/media/logo.png" alt="Logo" width="150" height="150">
 
-![Logo](https://github.com/borkdominik/bigER/blob/main/extension/media/logo.png)
-
+<br>
 
 **[[Home]]**
 
