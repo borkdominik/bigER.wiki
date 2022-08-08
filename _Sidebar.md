@@ -12,5 +12,5 @@
 - [[Supported ER Concepts]]
 
 **Development**
-- [[Issues]]
-- [[Contributing]]
+- [Issues](https://github.com/borkdominik/bigER/blob/main/docs/ISSUES.md)
+- [Contributing](https://github.com/borkdominik/bigER/blob/main/docs/CONTRIBUTING.md)
