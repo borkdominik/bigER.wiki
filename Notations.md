@@ -5,7 +5,6 @@ Supported Notations:
 - [Bachman](#bachman)
 - [Crow's Foot](#crows-foot)
 - [Chen](#chen)
-- [Min-Max](#min-max)
 - [UML](#uml)
 
 The notation can be changed in the header of `.erd` files:
@@ -27,11 +26,12 @@ notation=default
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A`  | None | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-none.png" width="300" height="100"> |
+| `A` or `A[]`  | None | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-none.png" width="300" height="100"> |
 | `A[1]`  | One |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-one.png" width="400" height="100">|
 | `A[N]` | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-many.png" width="400" height="100"> |
 | `A["abc"]`   | Custom | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-custom.png" width="400" height="100"> |
-
+| `A[min,max]`  | Between `min` and `max` | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/minmax-1.png" width="400" height="100"> |
+| `A[min,*]`  | Between `min` and no bound | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/minmax-2.png" width="400" height="100">|
 
 
 ## Bachman
@@ -61,12 +61,6 @@ notation=default
 | `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one.png" width="350" height="100"> |
 | `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-many.png" width="350" height="100">|
 
-## Min Max
-
-| Syntax | Description  | Diagram |
-| ------ | ------------ | ------- |
-| `A[min,max]`  | Between `min` and `max` | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-1.png" width="350" height="100"> |
-| `A[min,*]`  | Between `min` and no bound | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/minmax-2.png" width="350" height="100">|
 
 
 ## UML
