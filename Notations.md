@@ -24,6 +24,12 @@ notation=default
 
 ## Default
 
+Option: `default`
+
+The `default` option is currently the only notation that is supported for generating SQL code (`generate=sql`). Valid relationships for code generation are *One* `1` or *Many* `N` relationships.
+
+
+
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
 | `A` or `A[]`  | None | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/default-none.png" width="300" height="100"> |
