@@ -55,10 +55,10 @@ The `default` option is currently the only notation that is supported for genera
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A[?]`  | Zero or One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-zero-or-one.png" width="250" height="100"> |
-| `A[0+]`  | Zero or More |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-zero-or-more.png" width="250" height="100">|
-| `A[1]` | One and only One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-one-or-one.png" width="250" height="100"> |
-| `A[1+]`   | One or More | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/crows-one-or-more.png" width="250" height="100"> |
+| `A[?]`  | Zero or One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-zero-or-one.png" width="250" height="100"> |
+| `A[0+]`  | Zero or More |<img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-zero-or-more.png" width="250" height="100">|
+| `A[1]` | One and only One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-one-or-one.png" width="250" height="100"> |
+| `A[1+]`   | One or More | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-one-or-more.png" width="250" height="100"> |
 
 ## Chen
 
