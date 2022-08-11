@@ -2,6 +2,7 @@
 
 
 Supported Notations:
+- [Default](#default)
 - [Bachman](#bachman)
 - [Crow's Foot](#crows-foot)
 - [Chen](#chen)
