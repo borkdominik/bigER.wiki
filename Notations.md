@@ -45,10 +45,10 @@ The `default` option is currently the only notation that is supported for genera
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A[0]`  | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-zero.png" width="350" height="100"> |
-| `A[0+]`  | ? |<img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-zero-plus.png" width="350" height="100">|
-| `A[1]` | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-one.png" width="350" height="100"> |
-| `A[1+]`   | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/bachman-one-plus.png" width="350" height="100"> |
+| `A[0]`  | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-zero.png" width="350" height="100"> |
+| `A[0+]`  | ? |<img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-zero-plus.png" width="350" height="100">|
+| `A[1]` | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-one.png" width="350" height="100"> |
+| `A[1+]`   | ? | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-one-plus.png" width="350" height="100"> |
 
 
 ## Crow's Foot
