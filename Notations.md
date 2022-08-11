@@ -64,8 +64,8 @@ The `default` option is currently the only notation that is supported for genera
 
 | Syntax | Description  | Diagram |
 | ------ | ------------ | ------- |
-| `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-one.png" width="350" height="100"> |
-| `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/pre-release/docs/img/chen-many.png" width="350" height="100">|
+| `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/chen-one.png" width="350" height="100"> |
+| `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/chen-many.png" width="350" height="100">|
 
 
 
