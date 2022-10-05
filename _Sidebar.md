@@ -7,6 +7,7 @@
 ### [[Home]]
 
 **Usage**
+- [[Installation]]
 - [[Language]]
 - [[Notations]]
 - [[Supported ER Concepts]]
