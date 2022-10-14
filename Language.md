@@ -1,5 +1,3 @@
-This page describes how the language of bigER can be used for ER modeling.
-
 **📖 Table of Contents**
 1. [ER Model](#er-model)
    - [Generator](#generator)
