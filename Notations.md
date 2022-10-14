@@ -1,13 +1,4 @@
-> ⚠️ Multi-notation support is still an experimental feature!
-
-
-Supported Notations:
-- [Default](#default)
-- [Bachman](#bachman)
-- [Crow's Foot](#crows-foot)
-- [Chen](#chen)
-- [UML](#uml)
-
+## Changing the Notation
 The notation can be changed in the header of `.erd` files:
 
 ```java
@@ -23,54 +14,13 @@ notation=default
 > The `default` option is used if the notation is not specified.
 
 
-## Default
+## Overview
 
-Option: `default`
+| Syntax | Description |  Bachman | Chen | Crow's Foot |
+| ------ | ------ | ------ | ------- | ------- |
+| `0..1`| Zero or One | <img width="175" alt="Bachman Zero or One" src="https://user-images.githubusercontent.com/39776671/195888052-f3805138-bd73-4c91-8a3f-2c1a171d931a.png"> | <img width="175" alt="Chen Zero or One" src="https://user-images.githubusercontent.com/39776671/195888821-d79efaf1-22aa-4555-b773-8fef5a170a50.png"> | <img width="175" alt="Crows Foot Zero or One" src="https://user-images.githubusercontent.com/39776671/195888835-9a1f8ca1-8b61-4114-b058-9640d2f41413.png"> |
+| `0..N`| Zero or Many  | <img width="175" alt="Bachman Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888057-62679d01-6075-46ef-bf8f-451f9f3a7cb2.png"> | <img width="175" alt="Chen Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888826-665c5d1e-8f22-48a5-9ddc-fe97b1dd9048.png"> | <img width="175" alt="Crows Foot Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888839-27c82d7a-ab36-420e-bd42-43d253da17db.png"> |
+| `1` or `1..1` | One and only One  | <img width="175" alt="Bachman One" src="https://user-images.githubusercontent.com/39776671/195888055-953f6f8b-a3f9-4d7b-bd2a-d038dccbab49.png"> | <img width="179" alt="Chen One" src="https://user-images.githubusercontent.com/39776671/195888814-1f9b1d95-b048-4152-a6d9-21173f865a81.png"> | <img width="175" alt="Crows Foot One" src="https://user-images.githubusercontent.com/39776671/195888829-05177648-72c6-46c3-8b48-1ee77198be12.png"> |
+| `N` or `1..N`| One or Many | <img width="175" alt="Bachman Many" src="https://user-images.githubusercontent.com/39776671/195888059-49bd8006-efa7-440a-a07f-c1bc6b7627d9.png"> | <img width="175" alt="Chen Many" src="https://user-images.githubusercontent.com/39776671/195888820-7d2622b2-700d-4999-a542-a5e653b34dfc.png"> | <img width="175" alt="Crows Foot Many" src="https://user-images.githubusercontent.com/39776671/195888832-1207d3dd-d5f5-4b93-8864-c757ae13711a.png"> |
 
-The `default` option is currently the only notation that is supported for generating SQL code (`generate=sql`). Valid relationships for code generation are *One* `1` or *Many* `N` relationships.
-
-
-
-| Syntax | Description  | Diagram |
-| ------ | ------------ | ------- |
-| `A` or `A[]`  | None | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/default-none.png" width="300" height="100"> |
-| `A[1]`  | One |<img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/default-one.png" width="400" height="100">|
-| `A[N]` | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/default-many.png" width="400" height="100"> |
-| `A["abc"]`   | Custom | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/default-custom.png" width="400" height="100"> |
-| `A[min,max]`  | Between `min` and `max` | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/minmax-1.png" width="400" height="100"> |
-| `A[min,*]`  | Between `min` and no bound | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/minmax-2.png" width="400" height="100">|
-
-
-## Bachman
-
-
-| Syntax | Description  | Diagram |
-| ------ | ------------ | ------- |
-| `A[0]`  | Zero or One (0..1) | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-zero.png" width="350" height="100"> |
-| `A[0+]`  | Zero or More (0..N) |<img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-zero-plus.png" width="350" height="100">|
-| `A[1]` | One and only One (1..1)| <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-one.png" width="350" height="100"> |
-| `A[1+]`   | One or More (1..N) | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/bachman-one-plus.png" width="350" height="100"> |
-
-
-## Crow's Foot
-
-| Syntax | Description  | Diagram |
-| ------ | ------------ | ------- |
-| `A[?]`  | Zero or One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-zero-or-one.png" width="250" height="100"> |
-| `A[0+]`  | Zero or More |<img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-zero-or-more.png" width="250" height="100">|
-| `A[1]` | One and only One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-one-or-one.png" width="250" height="100"> |
-| `A[1+]`   | One or More | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/crows-one-or-more.png" width="250" height="100"> |
-
-## Chen
-
-| Syntax | Description  | Diagram |
-| ------ | ------------ | ------- |
-| `A[1]`  | One | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/chen-one.png" width="350" height="100"> |
-| `A[N]`  | Many | <img src="https://raw.githubusercontent.com/borkdominik/bigER/main/docs/img/chen-many.png" width="350" height="100">|
-
-
-
-## UML
-
-**⚠️ TODO**
 
