@@ -8,7 +8,7 @@ Perform the following steps to create a new GitHub Release:
 4. Push the newly created tag to remote: `git push origin v0.2.1`
 
 
-This will run a GitHub workflow action to create a release on GitHub with the changelog content and `.vsix`-file.
+This will run a GitHub workflow action that creates a release on GitHub with the changelog content and `.vsix`-file.
 
 
 ## VS Code Marketplace Release
