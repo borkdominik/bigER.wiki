@@ -1,6 +1,5 @@
 **📖 Table of Contents**
 1. [ER Model](#er-model)
-   - [Generator](#generator)
    - [Notation](#notation)
 2. [Entity](#entity)
    - [Weak Entity](#weak-entity)
@@ -13,51 +12,31 @@
    - [Cardinality](#cardinality)
 5. [Comments](#comments)
 
+> Last updated for: _v0.3.0_
 <br>
+
 
 ## ER Model
 
-ER models are specified in `.erd` files with the `erdiagram` keyword and a *model name*. 
-
-After the header follow *options* for changing the [generator](#generator) or [notation](#notation) before the specification of *model elements*. 
+ER models are specified in `.erd` files with the `erdiagram` keyword and a *model name*. After the header follows an optional [notation](#notation), before specification of the *model elements* (i.e. entities and relationships). 
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
-  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/header-syntax.png" width="50%"/>
+  <img width="75%" alt="Syntax Graph - Model" src="https://user-images.githubusercontent.com/39776671/214162996-e357dced-d445-4e8a-a03c-277c168bc623.png">
 </details>
 
 ```java
-// header
+// header (required)
 erdiagram Name
 
-// options, can be in any order
-generate=off
+// notation (optional)
 notation=default
 
 // model elements
-entity A { id key }
-entity B { id key }
-relationship R { E1 -> E2 }  
+entity E1 { id1 key }
+entity E2 { id2 key }
+relationship Rel { E1 -> E2 }  
 ```
-
-<br>
-
-
-### Generator
-
-The `generate` option enables the code generator.
-
-<details>
-  <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
-  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/generate-syntax.png" width="25%">
-</details>
-
-| Option | Description  |
-|---|---|
-| `off` | Turns the code generator off.  |
-| `sql`  | Generate SQL tables in form of `CREATE TABLE` statements.  |
-
-
 
 <br>
 
@@ -70,17 +49,15 @@ See [Notations](https://github.com/borkdominik/bigER/wiki/Notations) for more in
 
 <details>
   <summary><strong>Syntax Graph</strong> <em>(click to open)</em></summary>
-  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/notation-syntax.png" width="25%"/>
+  <img src="https://raw.githubusercontent.com/borkdominik/bigER/documentation/docs/images/notation-syntax.png" width="30%"/>
 </details>
 
-| Option  | Description  |
+| Notation Type  | Description  |
 |---|---|
 | `default`  | Default Notation  |
 | `chen`  | Chen Notation |
-| `minmax`  | Min-Max Notation |
 | `bachman` | Bachman Notation |
 | `crowsfoot` | Crow's Foot Notation |
-| `uml` | UML Notation |
 
 
 <br>
