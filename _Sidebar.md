@@ -10,6 +10,7 @@
 - [[Installation]]
 - [[Language]]
 - [[Notations]]
+- [[SQL Generators]]
 - [[Supported ER Concepts]]
 
 **Development**
