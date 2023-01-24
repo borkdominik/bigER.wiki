@@ -8,28 +8,25 @@ The table below provides an overview of the supported ER concepts in bigER.
 | ------------- |:-------------:| :--------:| :-------: | ------------
 | **Entities**              | | | |
 | Strong Entity             | ✅ | ✅ | ✅ |
-| Weak Entity               | ✅ | ✅ | ✅ |
+| Weak Entity               | ✅ | ✅ | ❌ |
 | **Relationships**         | | | |
 | Binary Relationship       | ✅ | ✅ | ✅ | `A -> B`
 | Unary Relationship        | ✅ | ✅ | ✅ | `A -> A`
 | Ternary Relationship      | ✅ | ✅ | ✅ | `A -> B -> C`
-| N-ary Relationship        | ❌ | ❌ | ❌ | Only up to ternary (3-ary) supported
-| Cardinality               | ✅ | ✅ | ✅ | `1:1`, `1:N`, `N:1`, `N:N`
-| Cardinality Constraints   | ⏺ | ⏺ | ❌ | Alternative notation: <br> `A["0..1"] -> B["1..N"]`
-| Participation Constraints | ❌ | ❌ | ❌ | 
-| Roles                     | ⏺ | ⏺ | ❌ | Alternative notation: <br> `A["role1"] -> A["role2"]`
+| N-ary Relationship        | ❌ | ❌ | ❌ | up to ternary (3-ary) supported
+| Cardinality Constraints   | ✅ | ✅ | ❌ | `1` (one) or `N` (many) <br/>e.g. `A[1] -> B[N]` (_one-to-many_)
+| Participation Constraints | ✅ | ✅ | ❌ | `0` (zero/optional) or `1` (one/mandatory) <br/>e.g. `A[0..1]` (_zero-or-one_)
+| Roles                     | ✅ | ✅ | ❌ | `A[ N \| "role" ]`
 | **Attributes**            | | | |
-| Entity Attributes         | ✅ | ✅ | ✅ |
-| Relationship Attributes   | ✅ | ⏺ | ✅ | Graphical: Visible only on hover
-| Keys                      | ✅ | ✅ | ✅ | `key` (primary key) <br> `partial-key` (for weak entities)
-| Datatypes                 | ✅ | ✅ | ✅ | 
+| Entity Attributes         | ✅ | ✅ | ✅ | 
+| Relationship Attributes   | ✅ | ⏺ | ✅ | visible only on hover (diagram)
+| Keys                      | ✅ | ✅ | ✅ | `attr key` (primary key) <br> `attr partial-key` (for weak entities)
+| Datatypes                 | ✅ | ✅ | ✅ | `attr1: INTEGER` or `attr2: VARCHAR(50)`
 | Composite Attribute       | ❌ | ❌ | ❌ | 
-| Multi-valued Attribute    | ✅ | ✅ | ❌ | Generator: not supported
-| Derived Attribute         | ✅ | ✅ | ✅ | 
-| Optional Attribute        | ✅ | ✅ | ✅ |
+| Multi-valued Attribute    | ✅ | ✅ | ❌ | `attr multi-valued`
+| Derived Attribute         | ✅ | ✅ | ✅ | `attr derived`
 | **EER Concepts**          | | | |
-| Generalisation            | ✅ | ✅ | ✅ | 
-| Aggregation               | ❌ | ❌ | ❌ |
+| Generalization            | ✅ | ✅ | ❌ | `A extends B`
 
 <br>
 
