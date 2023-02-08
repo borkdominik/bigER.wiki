@@ -1,3 +1,8 @@
+📖 **Table of Contents**
+1. [Changing the Notation](#changing-the-notation)
+2. [Overview of ER Notations](#overview-of-er-notations)
+3. [UML Notation](#uml-notation)
+
 ## Changing the Notation
 The notation can be changed in the header of `.erd` files:
 
@@ -39,17 +44,17 @@ UML is often used for data modeling and its concepts are similar to ER modeling 
 - Visibility of attributes can be specified
 - Aggregation and Composition relationships can be specified 
 
-#### Binary- & Ternary Relationships
+### Binary- & Ternary Relationships
 
 | Binary without labels | Binary with labels |
 | --- | --- |
-|<img width="500" alt="UML Notation: binary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217596196-323f684c-1edb-4830-9f81-975ce50a9d0e.png">| <img width="500" alt="UML Notation: binary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597276-1e244d97-e7d1-417f-9922-92ebeac3bef4.png">|
+|<img width="400" alt="UML Notation: binary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217596196-323f684c-1edb-4830-9f81-975ce50a9d0e.png">| <img width="400" alt="UML Notation: binary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597276-1e244d97-e7d1-417f-9922-92ebeac3bef4.png">|
 
 | Ternary without labels | Ternary with labels |
 | --- | --- |
-|<img width="500" alt="UML Notation: ternary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217595987-37199866-9bc3-4727-9154-d7a02c7dac3f.png">|<img width="500" alt="UML Notation: ternary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597735-88bb8ebd-22b9-4abe-8e05-c391fb26b550.png">|
+|<img width="400" alt="UML Notation: ternary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217595987-37199866-9bc3-4727-9154-d7a02c7dac3f.png">|<img width="400" alt="UML Notation: ternary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597735-88bb8ebd-22b9-4abe-8e05-c391fb26b550.png">|
 
-#### Visibility
+### Visibility
 
 The UML Notation allows specifying the _visibility_ of attributes. The visibility is shown in the diagram, and it has no effect on the output of the generators. 
 
@@ -74,10 +79,21 @@ entity Example2 {
 
 </details>
 
-<img width="561" alt="Screenshot 2023-02-08 at 18 16 44" src="https://user-images.githubusercontent.com/39776671/217603754-cb862b2e-f8fc-471a-a8e0-401a2c44aef3.png">
+<img width="450" alt="Screenshot 2023-02-08 at 18 16 44" src="https://user-images.githubusercontent.com/39776671/217603754-cb862b2e-f8fc-471a-a8e0-401a2c44aef3.png">
 
 
-#### Aggregation & Composition
+### Aggregation & Composition
+
+| Name | Syntax | Diagram |
+| --- | --- | --- |
+| Aggregation (right) | `A -* B` | <img width="400" alt="Aggregation (right)" src="https://user-images.githubusercontent.com/39776671/217606693-779402a4-ba8d-490f-9a39-ee6c8b6eb5ac.png"> |
+| Aggregation (left) | `A *- B` |<img width="400" alt="Aggregation (left)" src="https://user-images.githubusercontent.com/39776671/217606699-6a8ccee8-8210-49de-83ca-7695f3610140.png"> |
+| Composition (right) | `A -o B` | <img width="400" alt="Composition (right)" src="https://user-images.githubusercontent.com/39776671/217606703-72a7de4e-1913-4bad-887b-b19eb38ebc3f.png">|
+| Composition (left) | `A o- B` | <img width="400" alt="Composition (left)" src="https://user-images.githubusercontent.com/39776671/217606706-3b7e735c-02bd-4d73-ba1f-916a14e998c4.png"> |
+
+
+
+
 
 
 
