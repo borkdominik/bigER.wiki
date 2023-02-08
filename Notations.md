@@ -20,10 +20,10 @@ The currently supported notations are:
 - Bachman: `bachman`
 - Chen: `chen`
 - Crow's Foot: `crowsfoot`
+- UML: `uml`
 
 
-
-## Overview
+## Overview of ER Notations
 
 | Syntax | Description |  Bachman | Chen | Crow's Foot |
 | ------ | ------ | ------ | ------- | ------- |
@@ -31,5 +31,55 @@ The currently supported notations are:
 | `[0..N]`| Zero or Many  | <img width="175" alt="Bachman Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888057-62679d01-6075-46ef-bf8f-451f9f3a7cb2.png"> | <img width="175" alt="Chen Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888826-665c5d1e-8f22-48a5-9ddc-fe97b1dd9048.png"> | <img width="175" alt="Crows Foot Zero or Many" src="https://user-images.githubusercontent.com/39776671/195888839-27c82d7a-ab36-420e-bd42-43d253da17db.png"> |
 | `[1]` or `[1..1]` | One and only One  | <img width="175" alt="Bachman One" src="https://user-images.githubusercontent.com/39776671/195888055-953f6f8b-a3f9-4d7b-bd2a-d038dccbab49.png"> | <img width="179" alt="Chen One" src="https://user-images.githubusercontent.com/39776671/195888814-1f9b1d95-b048-4152-a6d9-21173f865a81.png"> | <img width="175" alt="Crows Foot One" src="https://user-images.githubusercontent.com/39776671/195888829-05177648-72c6-46c3-8b48-1ee77198be12.png"> |
 | `[N]` or `[1..N]`| One or Many | <img width="175" alt="Bachman Many" src="https://user-images.githubusercontent.com/39776671/195888059-49bd8006-efa7-440a-a07f-c1bc6b7627d9.png"> | <img width="175" alt="Chen Many" src="https://user-images.githubusercontent.com/39776671/195888820-7d2622b2-700d-4999-a542-a5e653b34dfc.png"> | <img width="175" alt="Crows Foot Many" src="https://user-images.githubusercontent.com/39776671/195888832-1207d3dd-d5f5-4b93-8864-c757ae13711a.png"> |
+
+## UML Notation
+
+UML is often used for data modeling and its concepts are similar to ER modeling with slight variations. In bigER, the UML notation has the following differences:
+- Binary relationships are rendered as direct connections with no connecting diamond node
+- Visibility of attributes can be specified
+- Aggregation and Composition relationships can be specified 
+
+#### Binary- & Ternary Relationships
+
+| Binary without labels | Binary with labels |
+| --- | --- |
+|<img width="500" alt="UML Notation: binary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217596196-323f684c-1edb-4830-9f81-975ce50a9d0e.png">| <img width="500" alt="UML Notation: binary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597276-1e244d97-e7d1-417f-9922-92ebeac3bef4.png">|
+
+| Ternary without labels | Ternary with labels |
+| --- | --- |
+|<img width="500" alt="UML Notation: ternary relationship without edge labels" src="https://user-images.githubusercontent.com/39776671/217595987-37199866-9bc3-4727-9154-d7a02c7dac3f.png">|<img width="500" alt="UML Notation: ternary relationship with edge labels" src="https://user-images.githubusercontent.com/39776671/217597735-88bb8ebd-22b9-4abe-8e05-c391fb26b550.png">|
+
+#### Visibility
+
+The UML Notation allows specifying the _visibility_ of attributes. The visibility is shown in the diagram, and it has no effect on the output of the generators. 
+
+<details><summary>Show Textual ER Model <em>(click to open)</em></summary>
+<br/>
+
+```
+entity Example1 {
+    + attr1: INT key
+    - attr2: VARCHAR
+    # attr3: VARCHAR
+    ~ attr4: DATE
+}
+
+entity Example2 {
+    public attr1: INT key
+    private attr2: VARCHAR
+    protected attr3: VARCHAR
+    package attr4: DATE
+}
+```
+
+</details>
+
+<img width="561" alt="Screenshot 2023-02-08 at 18 16 44" src="https://user-images.githubusercontent.com/39776671/217603754-cb862b2e-f8fc-471a-a8e0-401a2c44aef3.png">
+
+
+#### Aggregation & Composition
+
+
+
 
 
