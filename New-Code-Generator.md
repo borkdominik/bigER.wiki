@@ -84,7 +84,9 @@ Registration of the commands is done in the `registerCommands()` method of the e
 ```typescript
 // File: erdiagram-lsp-extension.ts
 override registerCommands() {
-   this.context.subscriptions.push(vscode.commands.registerCommand("erdiagram.generate.sql.proxy", generateSqlHandler));
+   this.context.subscriptions.push(
+      vscode.commands.registerCommand("erdiagram.generate.sql.proxy", generateSqlHandler)
+   );
 }
 ```
 
