@@ -3,7 +3,7 @@ This page describes how the tool can be extended to include a new code generator
 
 ## Implementing the Generator
 
-Generators are implemented on the server-side in Java or Xtend. The generators are located within the `org.big.erd.generator` package. 
+Generators are implemented on the server-side in Java or Xtend. The generators are located within the [`org.big.erd.generator` package](https://github.com/borkdominik/bigER/tree/main/language-server/org.big.erd/src/main/java/org/big/erd/generator). 
 
 As a first step, a new code generator must implement the `IErGenerator` interface and its method. The code below, demonstrates how the interface is implemented for the `SqlGenerator`:
 
@@ -67,25 +67,48 @@ Start by adding a command contribution point in the `package.json` of the extens
 ]
 ```
 
-Next, provide a handler for the command and register the command with its handler in the extension. The handler is responsible for executing the command on the server and handling its response (see [`generateSqlHandler` for an example](https://github.com/borkdominik/bigER/blob/main/extension/src/commands/generate.ts)). Registration of the commands is done in the `registerCommands()` method of the extension (see [`erdiagram-lsp-extension.ts`](https://github.com/borkdominik/bigER/blob/main/extension/src/erdiagram-lsp-extension.ts)) 
-
-Finally, the command has to be made available for the webview. For this, simply add a button to the existing dropdown in the toolbar and provide an event listener that messages the extension that the command should be executed (see [`toolbar.ts`](https://github.com/borkdominik/bigER/blob/main/webview/src/toolbar.ts)). 
-
-```html
-<div class="dropdown-content">
-   <vscode-button id="generate-sql-button" appearance="secondary">Generate SQL</vscode-button>
-   <!-- add new button here -->
-</div>
-```
+Next, provide a handler for the command and register the command with its handler in the extension. The handler is responsible for executing the command on the server and handling its response (see [`generateSqlHandler` for an example](https://github.com/borkdominik/bigER/blob/main/extension/src/commands/generate.ts)).
 
 ```typescript
-(document.getElementById('generate-sql-button') as HTMLElement).addEventListener('click', async () => {
-    await vscodeApi.postMessage({ generateKind: 'sql' });
-});
-// additional event listeners...
+// File: generate.ts
+export const sqlServerCommand = "erdiagram.generate.sql";
+
+export const generateSqlHandler = async () => {
+    sendToServer(sqlServerCommand);
+};
 ```
 
-To handle the webview message, add a new if-branch for the newly defined `generateKind` in the `handleGenerateMessage()` method (located in `generate.ts`).
+Registration of the commands is done in the `registerCommands()` method of the extension (see [`erdiagram-lsp-extension.ts`](https://github.com/borkdominik/bigER/blob/main/extension/src/erdiagram-lsp-extension.ts)) 
 
 
+```typescript
+// File: erdiagram-lsp-extension.ts
+override registerCommands() {
+   this.context.subscriptions.push(vscode.commands.registerCommand("erdiagram.generate.sql.proxy", generateSqlHandler));
+}
+```
 
+## Add to Webview
+
+Finally, the command has to be made available for the webview. For this, simply add a new option to the existing `GenerateButton` in the toolbar (see [`button.ts`](https://github.com/borkdominik/bigER/blob/main/webview/src/toolbar/button.ts)). 
+
+```typescript
+export class GenerateButton implements ToolButtonDropdown {
+    constructor(
+        public readonly id = "btn_dropdown_generate",
+        public readonly label = "Generate",
+        public readonly icon = "file-code",
+        public readonly options = new Map<string, string>([
+            ["sql", "Generic SQL"],
+            ["postgres", "PostgreSQL"],
+            ["oracle", "Oracle SQL"],
+            ["mysql", "MySQL"],
+            ["mssql", "MS SQL"],
+            ["db2", "Db2"],
+            // Add new option here
+        ])
+    ) {}
+}
+```
+
+After re-building all the packages the new option should appear in the dropdown of the toolbar.
