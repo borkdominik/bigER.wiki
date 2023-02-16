@@ -26,6 +26,13 @@ Type  | PostgreSQL | Oracle SQL | MySQL | MS SQL | Db2
 **Clob** | `TEXT` | `CLOB` |  `CLOB` | `TEXT`, `NTEXT`  | `CLOB` |
 **Boolean** | `BOOLEAN` |   | `BOOLEAN`  | `BIT`  | |
 
+### Generate DROP Table Statements
+
+The VS Code extension provides a setting to generate `DROP TABLE` statements when generating SQL code. The setting is set to false by default and can be changed in the user or the workspace scope (note that workspace takes priority over user). 
+
+<img width="500" alt="VS Code Settings" src="https://user-images.githubusercontent.com/39776671/219365634-27fc5a2b-7357-4ac3-b760-3c9de198f8ce.png">
+
+
 ### Examples
 
 *ER Model*
