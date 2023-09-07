@@ -7,7 +7,7 @@ The Generator can be invoked from the textual editor through right-click in the 
 
 ## SQL
 
-The SQL Generator maps each entity and relationship to a `CREATE TABLE` statement, including primary- and foreign-key references. The generic SQL generator supports specification of any sort of datatype, when choosing the _PostgreSQL_, _Oracle SQL_, _MySQL_, _MS SQL_, or _Db2_ generator, the datatypes are mapped to the corresponding SQL dialect (see Datatypes below). If no datatype is specified for an, a default (`VARCHAR`) is used. 
+The SQL Generator maps each entity and relationship to a `CREATE TABLE` statement, including primary- and foreign-key references. The generic SQL generator supports specification of any sort of datatype. When choosing the _PostgreSQL_, _Oracle SQL_, _MySQL_, _MS SQL_, or _Db2_ generator, the datatypes are mapped to the corresponding SQL dialect (see Datatypes below). If no datatype is specified for an attribute, the default datatype `VARCHAR` is used. 
 
 ### Datatypes
 
