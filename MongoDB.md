@@ -82,16 +82,16 @@ db.createCollection("R1", {
 
 After executing the generated code on a running MongoDB instance, documents can be added to the collections using, e.g., [MongoDB Shell `mongosh`](https://www.mongodb.com/docs/mongodb-shell/#mongodb-shell--mongosh-) or the [MongoDB VS Code extension](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode). 
 
-✅ *Valid*:
+✅ *Valid*
 
 ```
-db.getCollection('Customer').insertOne({
-	id: 123,
-	name: "Alice"
+db.getCollection('E1').insertOne({
+	a1: 123,
+	a2: "Text"
 });
 ```
 
-❌ *Invalid*:
+❌ *Invalid*
 ```
 db.getCollection('E1').insertOne({
 	a1: 123,
