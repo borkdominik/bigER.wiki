@@ -2,8 +2,6 @@ The MongoDB export uses a new database and creates a new collection for each ent
 
 ## Examples
 
-### Basic
-
 *ER Model*
 
 ```
