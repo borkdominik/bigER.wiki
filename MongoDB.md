@@ -26,55 +26,55 @@ relationship R1 {
 use("BasicExample");
 
 db.createCollection("E1", {
-	validator: {
-		$jsonSchema: {
-			bsonType: "object",
-			title: "E1 (Entity) Object Validation",
-			required: [ "a1" ],
-			properties: {
-				a1: {
-					bsonType: "int"
-				},
-				a2: {
-					bsonType: "string"
-				}
-			}
+    validator: {
+        $jsonSchema: {
+	    bsonType: "object",
+	    title: "E1 (Entity) Object Validation",
+	    required: [ "a1" ],
+	    properties: {
+                a1: {
+		    bsonType: "int"
+	    },
+                a2: {
+		    bsonType: "string"
 		}
+	    }
 	}
+    }
 });
 db.createCollection("E2", {
-	validator: {
-		$jsonSchema: {
-			bsonType: "object",
-			title: "E2 (Entity) Object Validation",
-			required: [ "a3" ],
-			properties: {
-				a3: {
-					bsonType: "int"
-				},
-				a4: {
-					bsonType: "double"
-				}
-			}
+    validator: {
+        $jsonSchema: {
+            bsonType: "object",
+	    title: "E2 (Entity) Object Validation",
+	    required: [ "a3" ],
+	    properties: {
+	        a3: {
+		    bsonType: "int"
+	        },
+		a4: {
+		    bsonType: "double"
 		}
+	    }
 	}
+    }
 });
 db.createCollection("R1", {
-	validator: {
-		$jsonSchema: {
-			bsonType: "object",
-			title: "R1 (Relationship) Object Validation",
-			required: [ "a1", "a3" ],
-			properties: {
-				a1: {
-					bsonType: "int",
-				},
-				a3: {
-					bsonType: "int",
-				},
-			}
-		}
+    validator: {
+	$jsonSchema: {
+	    bsonType: "object",
+	    title: "R1 (Relationship) Object Validation",
+	    required: [ "a1", "a3" ],
+	    properties: {
+		a1: {
+		    bsonType: "int",
+		},
+		a3: {
+		    bsonType: "int",
+		},
+	    }
 	}
+    }
 });
 ```
 
@@ -84,15 +84,15 @@ After executing the generated code on a running MongoDB instance, documents can 
 
 ```
 db.getCollection('E1').insertOne({
-	a1: 123,
-	a2: "Text"
+    a1: 123,
+    a2: "Text"
 });
 ```
 
 ❌ *Invalid*
 ```
 db.getCollection('E1').insertOne({
-	a1: 123,
-	a2: 123
+    a1: 123,
+    a2: 123
 });
 ```
