@@ -1,15 +1,6 @@
-## Using the Generator
-
-The Generator can be invoked from the textual editor through right-click in the editor (see left image below) or right-click on a `.erd` file. To invoke the Generator from the diagram, hover over the corresponding button in the toolbar (see right image below).
-
-<img width="50%" alt="Execute generator on .erd textual editor right-click" src="https://user-images.githubusercontent.com/39776671/214153953-889281fc-11c4-4358-a4f0-7880e3d15c0d.png">
-<img width="36%" alt="Execute generator from Diagram" src="https://user-images.githubusercontent.com/39776671/214153767-16915d18-da00-4ffb-b2a1-64b49a296233.png">
-
-## SQL
-
 The SQL Generator maps each entity and relationship to a `CREATE TABLE` statement, including primary- and foreign-key references. The generic SQL generator supports specification of any sort of datatype. When choosing the _PostgreSQL_, _Oracle SQL_, _MySQL_, _MS SQL_, or _Db2_ generator, the datatypes are mapped to the corresponding SQL dialect (see Datatypes below). If no datatype is specified for an attribute, the default datatype `VARCHAR` is used. 
 
-### Datatypes
+## Datatypes
 
 Known datatypes are mapped to valid datatypes in the corresponding SQL dialect (see Example below)
 
@@ -26,14 +17,14 @@ Type  | PostgreSQL | Oracle SQL | MySQL | MS SQL | Db2
 **Clob** | `TEXT` | `CLOB` |  `CLOB` | `TEXT`, `NTEXT`  | `CLOB` |
 **Boolean** | `BOOLEAN` |   | `BOOLEAN`  | `BIT`  | |
 
-### Generate DROP Table Statements
+## Generate DROP Table Statements
 
 The VS Code extension provides a setting to generate `DROP TABLE` statements when generating SQL code. The setting is set to false by default and can be changed in the user or the workspace scope (note that workspace takes priority over user). 
 
 <img width="500" alt="VS Code Settings" src="https://user-images.githubusercontent.com/39776671/219365634-27fc5a2b-7357-4ac3-b760-3c9de198f8ce.png">
 
 
-### Examples
+## Examples
 
 *ER Model*
 ```
