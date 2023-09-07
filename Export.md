@@ -1,14 +1,14 @@
 bigER allows exporting a created ER model (specified in a `*.erd` file) into a variety of formats that are commonly used for databases. Currently, the following export formats are supported:
-- [SQL](), including:
+- [SQL](https://github.com/borkdominik/bigER/wiki/SQL-Export), including:
    - Generic SQL
    - PostgreSQL
    - Oracle SQL
    - MySQL
    - MS SQL
    - Db2
-- [MongoDB]()
-- [Neo4j]()
-- [Cassandra]()
+- [MongoDB](https://github.com/borkdominik/bigER/wiki/MongoDB-Export)
+- [Neo4j](https://github.com/borkdominik/bigER/wiki/Neo4j-Export)
+- [Cassandra](https://github.com/borkdominik/bigER/wiki/Cassandra-Export)
 
 ## Usage
 
