@@ -9,9 +9,13 @@
 **Usage**
 - [[Installation]]
 - [[Language]]
-- [[Notations]]
-- [[SQL Generators]]
 - [[Supported ER Concepts]]
+- [[Notations]]
+- [[Export]]
+   - [SQL](https://github.com/borkdominik/bigER/wiki/SQL-Generators)
+   - [MongoDB](https://github.com/borkdominik/bigER/wiki/MongoDB-Export)
+   - [Neo4j]()
+   - [Cassandra]()
 
 **Development**
 - [[Metamodel]]
