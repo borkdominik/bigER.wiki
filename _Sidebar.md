@@ -12,7 +12,7 @@
 - [[Supported ER Concepts]]
 - [[Notations]]
 - [[Export]]
-   - [SQL](https://github.com/borkdominik/bigER/wiki/SQL-Generators)
+   - [SQL](https://github.com/borkdominik/bigER/wiki/SQL-Export)
    - [MongoDB](https://github.com/borkdominik/bigER/wiki/MongoDB-Export)
    - [Neo4j]()
    - [Cassandra]()
