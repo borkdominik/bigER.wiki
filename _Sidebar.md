@@ -15,7 +15,7 @@
    - [SQL](https://github.com/borkdominik/bigER/wiki/SQL-Export)
    - [MongoDB](https://github.com/borkdominik/bigER/wiki/MongoDB-Export)
    - [Neo4j](https://github.com/borkdominik/bigER/wiki/Neo4j-Export)
-   - [Cassandra]()
+   - [Cassandra](https://github.com/borkdominik/bigER/wiki/Cassandra-Export)
 
 **Development**
 - [[Metamodel]]
