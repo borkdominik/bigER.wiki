@@ -1,6 +1,6 @@
-The MongoDB export uses a new database and creates a new collection for each entity and relationship from the ER model. The collections further specify a JSON schema that can be used for validation, with attributes mapped to properties and datatypes used as `bsonType`. See [JSON Schema](https://json-schema.org/) and the [MongoDB Manual on JSON Schema Validation](https://www.mongodb.com/docs/manual/core/schema-validation/specify-json-schema/#specify-json-schema-validation) for more information.
+The MongoDB export selects a database using the ER model's name, or creates a new one if it does not exist. For each entity and relationship in the ER model, a new collection is created. The collections further specify a JSON schema that can be used for validation, with attributes mapped to properties and their datatypes used as `bsonType`. See the official [JSON Schema documentation](https://json-schema.org/overview/what-is-jsonschema) and the [MongoDB documentation on JSON Schema Validation](https://www.mongodb.com/docs/manual/core/schema-validation/specify-json-schema/#specify-json-schema-validation) for more information.
 
-## Examples
+## Example
 
 *ER Model*
 
@@ -82,7 +82,7 @@ After executing the generated code on a running MongoDB instance, documents can 
 
 ✅ *Valid*
 
-```
+```js
 db.getCollection('E1').insertOne({
     a1: 123,
     a2: "Text"
@@ -90,9 +90,11 @@ db.getCollection('E1').insertOne({
 ```
 
 ❌ *Invalid*
-```
+```js
 db.getCollection('E1').insertOne({
     a1: 123,
     a2: 123
 });
 ```
+
+> Invalid, since the property `a2` is of type `number` and not `string` as specified in the exported schema above.
