@@ -2,7 +2,7 @@ The MongoDB export selects a database using the ER model's name, or creates a ne
 
 ## Example
 
-*ER Model*
+**ER Model**
 
 ```
 erdiagram BasicExample
@@ -20,7 +20,7 @@ relationship R1 {
 }
 ```
 
-*MongoDB Export*
+**MongoDB Export**
 
 ```js
 use("BasicExample");
@@ -78,9 +78,9 @@ db.createCollection("R1", {
 });
 ```
 
-After executing the generated code on a running MongoDB instance, documents can be added to the collections using, e.g., [MongoDB Shell `mongosh`](https://www.mongodb.com/docs/mongodb-shell/#mongodb-shell--mongosh-) or the [MongoDB VS Code extension](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode). 
+After executing the generated code on a running MongoDB instance, documents can be added to the collections using, e.g., [MongoDB Shell `mongosh`](https://www.mongodb.com/docs/mongodb-shell/#mongodb-shell--mongosh-) or the [MongoDB VS Code extension](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode). When inserting new documents, the properties are validated against the specified JSON schema as demonstrated below:
 
-✅ *Valid*
+✅ **Valid**
 
 ```js
 db.getCollection('E1').insertOne({
@@ -89,7 +89,7 @@ db.getCollection('E1').insertOne({
 });
 ```
 
-❌ *Invalid*
+❌ **Invalid**
 ```js
 db.getCollection('E1').insertOne({
     a1: 123,
