@@ -1,5 +1,5 @@
 ### Welcome to the bigER Wiki!
 
-The Wiki includes documentation of the project and serves as a knowledge base. 
+This Wiki serves as the primary source of information regarding documentation of the bigER modeling tool.
 
 See the sidebar to the right to navigate through the available pages.
